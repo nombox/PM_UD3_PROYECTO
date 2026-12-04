@@ -13,3 +13,12 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Archivos de estado local de Android Studio moderno
+/.idea/deploymentTargetSelector.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/kotlinc.xml
+/.idea/migrations.xml
+# Ignorar carpetas build en todos los submódulos (no solo en la raíz)
+build/
+# Caché de miniaturas en Windows
+Thumbs.db
